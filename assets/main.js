@@ -122,9 +122,7 @@
   });
 
   /* Scroll horizontal fixado */
-  const hs = $('.hscroll'), track = $('.hscroll__track'), hsView = $('.hscroll__viewport');
-  const hsCount = $('.hscroll__count'), hsTotal = track.children.length;
-  let hsDist = 0;
+  const hs = $('.hscroll'), track = $('.hscroll__track'), hsView = $('.hscroll__viewport');  let hsDist = 0;
   function sizeH() {
     hsDist = Math.max(0, track.scrollWidth - hsView.clientWidth);
     hs.style.setProperty('--hs-h', `${innerHeight + hsDist}px`);
@@ -134,11 +132,7 @@
     if (!hs) return;
     const top = hs.getBoundingClientRect().top;
     const p = Math.min(Math.max(-top / (hs.offsetHeight - innerHeight || 1), 0), 1);
-    track.style.transform = `translate3d(${-p * hsDist}px,0,0)`;
-    hs.style.setProperty('--hs-p', p.toFixed(4));
-    const n = Math.round(p * (hsTotal - 1)) + 1;
-    hsCount.textContent = `${String(n).padStart(2, '0')} / ${String(hsTotal).padStart(2, '0')}`;
-  }
+    track.style.transform = `translate3d(${-p * hsDist}px,0,0)`;  }
   addEventListener('resize', sizeH);
   addEventListener('load', sizeH);
   sizeH();
