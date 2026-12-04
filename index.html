@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200;0,300;0,400;0,500;1,300&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
 
@@ -49,26 +49,23 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero__pattern" aria-hidden="true"></div>
+  <div class="hero__media">
+    <img src="assets/img/escada-luz.jpg" alt="Ambiente minimalista com escada iluminada por luz natural e poltrona verde" fetchpriority="high">
+  </div>
   <div class="hero__text">
     <p class="eyebrow reveal">Design de interiores · Soraia Lopes</p>
     <h1 class="hero__title">
-      <span class="line"><span>Interiores que</span></span>
-      <span class="line"><span>refletem sua</span></span>
-      <span class="line"><span><em>história.</em></span></span>
+      <span class="line"><span>Interiores que refletem</span></span>
+      <span class="line"><span>sua <em>história.</em></span></span>
     </h1>
-    <p class="hero__lead reveal">Projetos sob medida, elegantes e acessíveis — pensados para que cada ambiente seja uma extensão de quem você é.</p>
-    <div class="hero__ctas reveal">
-      <a href="#contato" class="btn">Quero transformar meu espaço</a>
-      <a href="#projetos" class="link-arrow">Ver ambientes <span>→</span></a>
+    <div class="hero__foot reveal">
+      <p class="hero__lead">Projetos sob medida, elegantes e acessíveis — pensados para que cada ambiente seja uma extensão de quem você é.</p>
+      <div class="hero__ctas">
+        <a href="#contato" class="btn">Agendar uma conversa</a>
+        <a href="#projetos" class="link-arrow">Ver ambientes <span>→</span></a>
+      </div>
     </div>
   </div>
-  <div class="hero__stage">
-    <canvas id="scene" aria-label="Símbolo Studio Solo em 3D — mova o mouse para girar"></canvas>
-    <div class="hero__fallback" aria-hidden="true"><svg><use href="#logo-s"/></svg></div>
-    <p class="hero__hint"><span class="dot"></span> <span class="hint-fine">mova o mouse · clique para girar</span><span class="hint-touch">arraste para girar</span></p>
-  </div>
-  <a href="#sobre" class="hero__scroll" aria-label="Rolar para a próxima seção"><span></span></a>
 </section>
 
 <!-- MARQUEE -->
@@ -83,10 +80,9 @@
 <!-- SOBRE -->
 <section class="about" id="sobre">
   <div class="about__media">
-    <div class="tilt tilt--frame" data-tilt="10">
+    <div class="tilt tilt--frame">
       <img src="assets/img/arco-escada.jpg" alt="Ambiente minimalista com arco, escada e poltrona verde" loading="lazy">
-      <span class="tilt__glare"></span>
-      <div class="about__badge tilt__float">
+      <div class="about__badge">
         <svg><use href="#logo-s"/></svg>
         <span>Fundadora<br>Studio Solo</span>
       </div>
@@ -110,14 +106,13 @@
   <div class="attrs__head">
     <p class="eyebrow reveal">Nossos atributos</p>
     <h2 class="h2 reveal">Quatro pilares em <em>equilíbrio.</em></h2>
-    <p class="reveal attrs__desc" id="attrDesc">Passe o mouse pelos círculos.</p>
   </div>
-  <div class="venn reveal" role="list">
-    <button class="venn__c" role="listitem" data-desc="Linhas limpas e respiro visual: só o que tem função e significado permanece."><span>Clean</span></button>
-    <button class="venn__c" role="listitem" data-desc="Soluções atuais, materiais inteligentes e tecnologia a favor do seu dia a dia."><span>Moderno</span></button>
-    <button class="venn__c" role="listitem" data-desc="Qualidade de alto padrão com escolhas conscientes, dentro do seu orçamento."><span>Acessível</span></button>
-    <button class="venn__c" role="listitem" data-desc="Sofisticação nos detalhes: proporção, textura e luz trabalhando juntas."><span>Elegante</span></button>
-  </div>
+  <ul class="pillars">
+    <li class="reveal"><span>01</span><h3>Clean</h3><p>Linhas limpas e respiro visual: só o que tem função e significado permanece.</p></li>
+    <li class="reveal"><span>02</span><h3>Moderno</h3><p>Soluções atuais, materiais inteligentes e tecnologia a favor do seu dia a dia.</p></li>
+    <li class="reveal"><span>03</span><h3>Acessível</h3><p>Qualidade de alto padrão com escolhas conscientes, dentro do seu orçamento.</p></li>
+    <li class="reveal"><span>04</span><h3>Elegante</h3><p>Sofisticação nos detalhes: proporção, textura e luz trabalhando juntas.</p></li>
+  </ul>
 </section>
 
 <!-- SERVIÇOS -->
@@ -127,30 +122,26 @@
     <h2 class="h2 reveal">Do primeiro rabisco <em>à chave na mão.</em></h2>
   </div>
   <div class="cards">
-    <article class="card tilt reveal" data-tilt="8">
-      <span class="tilt__glare"></span>
-      <div class="card__icon tilt__float"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><path d="M10 10 38 38"/></svg></div>
+    <article class="card tilt reveal">
+      <div class="card__icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><path d="M10 10 38 38"/></svg></div>
       <h3>Projeto de interiores</h3>
       <p>Projeto completo com layout, iluminação, marcenaria, revestimentos e curadoria de mobiliário.</p>
       <span class="card__n">01</span>
     </article>
-    <article class="card tilt reveal" data-tilt="8">
-      <span class="tilt__glare"></span>
-      <div class="card__icon tilt__float"><svg viewBox="0 0 48 48"><path d="M4 30a20 20 0 0 1 40 0Z"/><path d="M4 38h40"/></svg></div>
+    <article class="card tilt reveal">
+      <div class="card__icon"><svg viewBox="0 0 48 48"><path d="M4 30a20 20 0 0 1 40 0Z"/><path d="M4 38h40"/></svg></div>
       <h3>Consultoria</h3>
       <p>Encontros pontuais para destravar decisões: cores, layout, peças-chave e o que vale investir.</p>
       <span class="card__n">02</span>
     </article>
-    <article class="card tilt reveal" data-tilt="8">
-      <span class="tilt__glare"></span>
-      <div class="card__icon tilt__float"><svg viewBox="0 0 48 48"><rect x="18" y="4" width="12" height="40" rx="6"/></svg></div>
+    <article class="card tilt reveal">
+      <div class="card__icon"><svg viewBox="0 0 48 48"><rect x="18" y="4" width="12" height="40" rx="6"/></svg></div>
       <h3>Marcenaria sob medida</h3>
       <p>Peças desenhadas para o seu espaço, que organizam a rotina e valorizam cada centímetro.</p>
       <span class="card__n">03</span>
     </article>
-    <article class="card tilt reveal" data-tilt="8">
-      <span class="tilt__glare"></span>
-      <div class="card__icon tilt__float"><svg viewBox="0 0 48 48"><path d="M8 4v22a16 16 0 0 0 32 0"/></svg></div>
+    <article class="card tilt reveal">
+      <div class="card__icon"><svg viewBox="0 0 48 48"><path d="M8 4v22a16 16 0 0 0 32 0"/></svg></div>
       <h3>Acompanhamento de obra</h3>
       <p>Presença técnica do início ao fim, para que o projeto saia do papel exatamente como foi pensado.</p>
       <span class="card__n">04</span>
@@ -166,26 +157,22 @@
     <p class="reveal">Conforto, criatividade e harmonia — os três sentimentos que guiam cada ambiente.</p>
   </div>
   <div class="gallery">
-    <figure class="shot tilt reveal" data-tilt="12">
-      <img src="assets/img/ambiente-comfort.jpg" alt="Sala com poltrona cinza e cortina escura" loading="lazy">
-      <span class="tilt__glare"></span>
-      <figcaption class="tilt__float"><span>01</span>Comfort</figcaption>
+    <figure class="shot reveal">
+      <div class="shot__img"><img src="assets/img/ambiente-comfort.jpg" alt="Sala com poltrona cinza e cortina escura" loading="lazy"></div>
+      <figcaption><span class="shot__n">01</span><span class="shot__t">Comfort</span><span class="shot__k">Sala de estar</span></figcaption>
     </figure>
-    <figure class="shot tilt reveal" data-tilt="12">
-      <img src="assets/img/ambiente-creativity.jpg" alt="Poltrona de veludo verde ao lado de planta" loading="lazy">
-      <span class="tilt__glare"></span>
-      <figcaption class="tilt__float"><span>02</span>Creativity</figcaption>
+    <figure class="shot reveal">
+      <div class="shot__img"><img src="assets/img/ambiente-creativity.jpg" alt="Poltrona de veludo verde ao lado de planta" loading="lazy"></div>
+      <figcaption><span class="shot__n">02</span><span class="shot__t">Creativity</span><span class="shot__k">Living</span></figcaption>
     </figure>
-    <figure class="shot tilt reveal" data-tilt="12">
-      <img src="assets/img/ambiente-harmony.jpg" alt="Poltrona e luminárias de globo em parede texturizada" loading="lazy">
-      <span class="tilt__glare"></span>
-      <figcaption class="tilt__float"><span>03</span>Harmony</figcaption>
+    <figure class="shot reveal">
+      <div class="shot__img"><img src="assets/img/ambiente-harmony.jpg" alt="Poltrona e luminárias de globo em parede texturizada" loading="lazy"></div>
+      <figcaption><span class="shot__n">03</span><span class="shot__t">Harmony</span><span class="shot__k">Canto de leitura</span></figcaption>
     </figure>
   </div>
-  <div class="wide tilt reveal" data-tilt="5">
+  <div class="wide tilt reveal">
     <img src="assets/img/sala-verde.jpg" alt="Sala com sofá verde e parede com grafismo geométrico" loading="lazy">
-    <span class="tilt__glare"></span>
-    <p class="wide__quote tilt__float">“Ambientes que falam<br>sobre <em>você.</em>”</p>
+    <p class="wide__quote">“Ambientes que falam<br>sobre <em>você.</em>”</p>
   </div>
 </section>
 
@@ -212,12 +199,12 @@
       <p>Uma identidade construída sobre a proporção de Fibonacci — presente do papel à parede.</p>    </div>
     <div class="hscroll__viewport">
     <div class="hscroll__track">
-      <div class="hcard tilt" data-tilt="8"><img src="assets/img/parede-grafismo.jpg" alt="Parede verde com grafismo geométrico" loading="lazy"><span class="tilt__glare"></span></div>
-      <div class="hcard hcard--tall tilt" data-tilt="8"><img src="assets/img/escada-luz.jpg" alt="Escada iluminada por luz natural" loading="lazy"><span class="tilt__glare"></span></div>
-      <div class="hcard tilt" data-tilt="8"><img src="assets/img/tecido-s.jpg" alt="Etiqueta bordada com o símbolo S" loading="lazy"><span class="tilt__glare"></span></div>
-      <div class="hcard tilt" data-tilt="8"><img src="assets/img/caixa.jpg" alt="Caixa verde com logo Studio Solo" loading="lazy"><span class="tilt__glare"></span></div>
-      <div class="hcard tilt" data-tilt="8"><img src="assets/img/vela.jpg" alt="Vela e embalagem com grafismo" loading="lazy"><span class="tilt__glare"></span></div>
-      <div class="hcard tilt" data-tilt="8"><img src="assets/img/revista.jpg" alt="Revista aberta com projeto de interiores" loading="lazy"><span class="tilt__glare"></span></div>
+      <div class="hcard tilt"><img src="assets/img/parede-grafismo.jpg" alt="Parede verde com grafismo geométrico" loading="lazy"></div>
+      <div class="hcard tilt"><img src="assets/img/cartoes.jpg" alt="Cartões de visita com a identidade Studio Solo" loading="lazy"></div>
+      <div class="hcard tilt"><img src="assets/img/tecido-s.jpg" alt="Etiqueta bordada com o símbolo S" loading="lazy"></div>
+      <div class="hcard tilt"><img src="assets/img/caixa.jpg" alt="Caixa verde com logo Studio Solo" loading="lazy"></div>
+      <div class="hcard tilt"><img src="assets/img/vela.jpg" alt="Vela e embalagem com grafismo" loading="lazy"></div>
+      <div class="hcard tilt"><img src="assets/img/revista.jpg" alt="Revista aberta com projeto de interiores" loading="lazy"></div>
     </div>
     </div>
   </div>
@@ -225,9 +212,8 @@
 
 <!-- INSTAGRAM -->
 <section class="insta">
-  <div class="insta__media tilt" data-tilt="8">
+  <div class="insta__media tilt">
     <img src="assets/img/social.jpg" alt="Perfil do Studio Solo em celulares" loading="lazy">
-    <span class="tilt__glare"></span>
   </div>
   <div class="insta__text">
     <p class="eyebrow reveal">Acompanhe</p>
@@ -274,213 +260,6 @@
   <small>© <span id="year"></span> Studio Solo Interiores</small>
 </footer>
 
-<script type="importmap">
-{ "imports": {
-  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
-} }
-</script>
-<script src="assets/main.js?v=2" defer></script>
-<!-- Cena 3D inline: funciona até abrindo o arquivo direto (file://) -->
-<script type="module">
-import * as THREE from 'three';
-import { SVGLoader } from 'three/addons/loaders/SVGLoader.js';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-
-const canvas = document.getElementById('scene');
-const stage = canvas.parentElement;
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-// Símbolo "S" do manual (círculo com o S vazado)
-const S_PATH = 'M1041.28 745.25C1004.82 745.25 971.27 774.31 971.27 815.31C971.27 853.97 1002.60 885.25 1041.25 885.25C1080.07 885.25 1111.23 853.87 1111.23 815.30C1111.23 776.64 1080.26 745.25 1041.28 745.25ZM1061.53 877.37C1061.46 877.39 1061.40 877.41 1061.33 877.44C1058.18 878.52 1054.69 877.66 1052.34 875.31L985.71 808.71C978.94 801.94 977.38 791.51 981.98 783.10C985.22 777.18 993.25 765.52 1004.99 758.23C995.91 768.27 993.71 787.15 1006.25 799.97L1065.60 859.37C1071.27 865.04 1069.11 874.75 1061.53 877.37ZM1086.49 830.77L1045.73 789.99C1016.89 761.15 1096.50 732.54 1108.18 806.81C1108.06 805.49 1114.18 832.88 1092.56 859.42C1096.22 849.91 1094.30 838.59 1086.49 830.77Z';
-const CX = 1041.25, CY = 815.25;
-
-let renderer;
-try {
-  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
-} catch (e) { /* sem WebGL: mantém o SVG de fallback */ }
-
-if (renderer) init();
-
-function init() {
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-  renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.05;
-
-  const scene = new THREE.Scene();
-  const pmrem = new THREE.PMREMGenerator(renderer);
-  scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
-
-  const camera = new THREE.PerspectiveCamera(30, 1, 1, 3000);
-  camera.position.set(0, 0, 560);
-
-  scene.add(new THREE.AmbientLight(0xffffff, 0.35));
-  const key = new THREE.DirectionalLight(0xfff6ea, 1.6);
-  key.position.set(-200, 260, 380);
-  scene.add(key);
-  const rim = new THREE.DirectionalLight(0xd2d5d0, 1.2);
-  rim.position.set(260, -120, -300);
-  scene.add(rim);
-
-  // ---------- Medalhão S ----------
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="${S_PATH}"/></svg>`;
-  const data = new SVGLoader().parse(svg);
-  const shapes = data.paths.flatMap(p => SVGLoader.createShapes(p));
-
-  const discMat = new THREE.MeshPhysicalMaterial({ color: '#6c7b6c', roughness: 0.38, metalness: 0.08, clearcoat: 0.7, clearcoatRoughness: 0.25 });
-  const sMat = new THREE.MeshPhysicalMaterial({ color: '#eae8e0', roughness: 0.3, metalness: 0.02, clearcoat: 1, clearcoatRoughness: 0.15, sheen: 0.4 });
-
-  const medal = new THREE.Group();
-  const flip = new THREE.Group(); // inverte o eixo Y do SVG
-  flip.scale.set(1, -1, 1);
-  medal.add(flip);
-
-  const bevel = { bevelEnabled: true, bevelThickness: 3, bevelSize: 2.2, bevelSegments: 8, curveSegments: 64 };
-  shapes.forEach(shape => {
-    const disc = new THREE.ExtrudeGeometry(shape, { depth: 16, ...bevel });
-    disc.translate(-CX, -CY, -8);
-    flip.add(new THREE.Mesh(disc, discMat));
-    // os "furos" do círculo viram as peças do S, em relevo
-    shape.holes.forEach(h => {
-      const piece = new THREE.Shape(h.getPoints(80));
-      const g = new THREE.ExtrudeGeometry(piece, { depth: 26, ...bevel, bevelSize: 1.2 });
-      g.translate(-CX, -CY, -13);
-      const m = new THREE.Mesh(g, sMat);
-      m.userData.piece = true;
-      flip.add(m);
-    });
-  });
-  scene.add(medal);
-
-  // ---------- Formas geométricas flutuantes (elementos da marca) ----------
-  const floaters = [];
-  const addFloat = (mesh, x, y, z, speed, amp) => {
-    mesh.position.set(x, y, z);
-    mesh.userData = { base: new THREE.Vector3(x, y, z), speed, amp, phase: Math.random() * 6.28 };
-    floaters.push(mesh); scene.add(mesh);
-    return mesh;
-  };
-  const ring = new THREE.Mesh(new THREE.TorusGeometry(108, 0.9, 16, 200), new THREE.MeshStandardMaterial({ color: '#4b554b', roughness: 0.4, metalness: 0.3 }));
-  ring.rotation.set(1.2, 0.2, 0);
-  addFloat(ring, 0, 0, -10, 0.5, 4);
-
-  const beigeMat = new THREE.MeshPhysicalMaterial({ color: '#a8a09b', roughness: 0.45, clearcoat: 0.4 });
-  const sageMat = new THREE.MeshPhysicalMaterial({ color: '#d2d5d0', roughness: 0.35, clearcoat: 0.6 });
-  const darkMat = new THREE.MeshPhysicalMaterial({ color: '#4b554b', roughness: 0.4, clearcoat: 0.5 });
-  const brownMat = new THREE.MeshPhysicalMaterial({ color: '#776c63', roughness: 0.4, clearcoat: 0.4 });
-
-  addFloat(new THREE.Mesh(new THREE.SphereGeometry(15, 48, 48), beigeMat), -118, 78, 30, 0.9, 10);
-  const half = new THREE.Mesh(new THREE.CylinderGeometry(20, 20, 9, 64, 1, false, 0, Math.PI), sageMat);
-  half.rotation.set(Math.PI / 2, 0, 0.5);
-  addFloat(half, 122, -84, 40, 0.7, 12);
-  const bar = new THREE.Mesh(new THREE.CapsuleGeometry(6.5, 34, 8, 32), darkMat);
-  bar.rotation.z = 0.25;
-  addFloat(bar, 128, 74, -20, 0.6, 9);
-  addFloat(new THREE.Mesh(new THREE.SphereGeometry(7, 32, 32), brownMat), -100, -98, 60, 1.1, 8);
-  const cube = new THREE.Mesh(new THREE.BoxGeometry(18, 18, 18), sageMat);
-  addFloat(cube, -150, -10, -60, 0.8, 10);
-
-  // ---------- Sombra suave ----------
-  const sc = document.createElement('canvas'); sc.width = sc.height = 128;
-  const sx = sc.getContext('2d');
-  const grd = sx.createRadialGradient(64, 64, 0, 64, 64, 64);
-  grd.addColorStop(0, 'rgba(47,53,47,.45)'); grd.addColorStop(1, 'rgba(47,53,47,0)');
-  sx.fillStyle = grd; sx.fillRect(0, 0, 128, 128);
-  const shadow = new THREE.Mesh(new THREE.PlaneGeometry(220, 60), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false }));
-  shadow.rotation.x = -Math.PI / 2;
-  shadow.position.y = -125;
-  scene.add(shadow);
-
-  // ---------- Interação ----------
-  const target = { x: 0, y: 0 };
-  const rot = { x: 0, y: 0 };
-  let spin = 0, spinVel = 0, dragging = false, lastX = 0, hover = 0, hoverT = 0, scrollT = 0;
-  const pointer = new THREE.Vector2(-10, -10);
-  const ray = new THREE.Raycaster();
-
-  addEventListener('pointermove', e => {
-    target.y = (e.clientX / innerWidth - 0.5) * 1.1;
-    target.x = (e.clientY / innerHeight - 0.5) * 0.6;
-    const r = canvas.getBoundingClientRect();
-    pointer.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
-    if (dragging) {
-      spinVel = (e.clientX - lastX) * 0.012;
-      spin += spinVel; lastX = e.clientX;
-    }
-  }, { passive: true });
-  canvas.addEventListener('pointerdown', e => { dragging = true; lastX = e.clientX; spinVel = 0; });
-  addEventListener('pointerup', () => { dragging = false; });
-  canvas.addEventListener('pointerleave', () => pointer.set(-10, -10));
-  canvas.addEventListener('click', () => { if (Math.abs(spinVel) < 0.01) spinVel = 0.32; });
-  addEventListener('scroll', () => { scrollT = Math.min(scrollY / innerHeight, 1); }, { passive: true });
-
-  // ---------- Resize / visibilidade ----------
-  function resize() {
-    const w = stage.clientWidth, h = stage.clientHeight;
-    renderer.setSize(w, h, false);
-    camera.aspect = w / h;
-    // mantém o medalhão enquadrado em telas estreitas
-    camera.position.z = w / h < 0.9 ? 560 / Math.max(w / h, 0.55) * 0.9 : 560;
-    camera.updateProjectionMatrix();
-  }
-  new ResizeObserver(resize).observe(stage);
-  resize();
-
-  let visible = true;
-  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(stage);
-
-  const clock = new THREE.Clock();
-  let intro = 0;
-  function frame() {
-    requestAnimationFrame(frame);
-    if (!visible) return;
-    const t = clock.getElapsedTime();
-    intro = Math.min(t / 1.8, 1);
-    const ease = 1 - Math.pow(1 - intro, 4);
-
-    // hover no medalhão
-    ray.setFromCamera(pointer, camera);
-    hoverT = ray.intersectObject(medal, true).length ? 1 : 0;
-    hover += (hoverT - hover) * 0.08;
-    canvas.style.cursor = dragging ? 'grabbing' : hoverT ? 'pointer' : 'grab';
-
-    if (!dragging) { spinVel *= 0.95; spin += spinVel; }
-    // retorna suavemente o giro livre para a volta inteira mais próxima
-    if (!dragging && Math.abs(spinVel) < 0.004) {
-      const home = Math.round(spin / (Math.PI * 2)) * Math.PI * 2;
-      spin += (home - spin) * 0.04;
-    }
-
-    const idle = reduce ? 0 : Math.sin(t * 0.6) * 0.18;
-    rot.x += (target.x - rot.x) * 0.06;
-    rot.y += (target.y - rot.y) * 0.06;
-    medal.rotation.set(rot.x * 0.9, rot.y + idle + spin + (1 - ease) * -2.4 + scrollT * 1.2, rot.y * -0.08);
-    medal.position.y = (reduce ? 0 : Math.sin(t * 1.1) * 5) - scrollT * 40;
-    const s = (0.6 + ease * 0.4) * (1 + hover * 0.06);
-    medal.scale.setScalar(s);
-
-    // peças do S "saltam" no hover
-    medal.children[0].children.forEach(m => { if (m.userData.piece) m.position.z = hover * 8; });
-
-    floaters.forEach((f, i) => {
-      const u = f.userData;
-      f.position.x = u.base.x + rot.y * (20 + i * 6);
-      f.position.y = u.base.y + Math.sin(t * u.speed + u.phase) * u.amp - rot.x * (16 + i * 4);
-      f.rotation.y += 0.004 * (i + 1) * (reduce ? 0 : 1);
-      f.scale.setScalar(ease);
-    });
-    ring.rotation.x = 1.2 + rot.x * 0.8;
-    ring.rotation.y = 0.2 + rot.y * 0.6;
-
-    shadow.material.opacity = (0.9 - Math.abs(Math.sin(medal.rotation.y)) * 0.25) * ease;
-    shadow.scale.x = 1 - Math.abs(rot.x) * 0.3;
-
-    renderer.render(scene, camera);
-  }
-  frame();
-  document.body.classList.add('scene-ready');
-}
-</script>
+<script src="assets/main.js?v=4" defer></script>
 </body>
 </html>

@@ -60,32 +60,6 @@
     requestAnimationFrame(tick);
   }
 
-  /* Tilt 3D nas imagens/cards */
-  if (fine && !reduce) {
-    $$('[data-tilt]').forEach(el => {
-      const max = +el.dataset.tilt || 10;
-      let raf = 0;
-      el.addEventListener('pointerenter', () => el.classList.add('is-tilting'));
-      el.addEventListener('pointermove', e => {
-        cancelAnimationFrame(raf);
-        raf = requestAnimationFrame(() => {
-          const r = el.getBoundingClientRect();
-          const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-          el.style.setProperty('--ry', `${(x - .5) * max * 2}deg`);
-          el.style.setProperty('--rx', `${(.5 - y) * max * 2}deg`);
-          el.style.setProperty('--gx', `${x * 100}%`);
-          el.style.setProperty('--gy', `${y * 100}%`);
-          el.style.setProperty('--s', 1.025);
-        });
-      });
-      el.addEventListener('pointerleave', () => {
-        cancelAnimationFrame(raf);
-        el.classList.remove('is-tilting');
-        ['--rx', '--ry', '--s'].forEach(p => el.style.removeProperty(p));
-      });
-    });
-  }
-
   /* Cursor personalizado */
   if (fine && !reduce) {
     const c = $('.cursor');
@@ -98,28 +72,9 @@
       requestAnimationFrame(loop);
     })();
     document.addEventListener('pointerover', e => {
-      c.classList.toggle('is-hover', !!e.target.closest('a,button,[data-tilt],label,#scene'));
+      c.classList.toggle('is-hover', !!e.target.closest('a,button,label,.shot,.hcard'));
     });
   }
-
-  /* Atributos (Venn) */
-  const desc = $('#attrDesc');
-  const defaultDesc = desc.textContent;
-  $$('.venn__c').forEach(b => {
-    const show = () => {
-      $$('.venn__c').forEach(o => o.classList.toggle('is-active', o === b));
-      desc.style.opacity = 0;
-      setTimeout(() => { desc.textContent = b.dataset.desc; desc.style.opacity = 1; }, 180);
-    };
-    b.addEventListener('mouseenter', show);
-    b.addEventListener('focus', show);
-    b.addEventListener('click', show);
-  });
-  $('.venn').addEventListener('mouseleave', () => {
-    $$('.venn__c').forEach(o => o.classList.remove('is-active'));
-    desc.style.opacity = 0;
-    setTimeout(() => { desc.textContent = defaultDesc; desc.style.opacity = 1; }, 180);
-  });
 
   /* Scroll horizontal fixado */
   const hs = $('.hscroll'), track = $('.hscroll__track'), hsView = $('.hscroll__viewport');  let hsDist = 0;
